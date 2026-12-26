@@ -21,7 +21,7 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install pyinstaller flask flask-cors browser-use edge-tts moviepy google-genai pillow
+          pip install pyinstaller flask flask-cors browser-use playwright edge-tts moviepy google-genai pillow
 
       - name: Install Playwright Chromium
         run: |
